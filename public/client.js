@@ -1,3 +1,35 @@
+function getCardValue(card) {
+
+    let value = card.slice(0, -1);
+
+    if (value === "A") return 1;
+    if (["J","Q","K"].includes(value)) return 10;
+
+    return parseInt(value);
+}
+
+function getCardRank(card) {
+
+    let value = card.slice(0, -1);
+
+    if (value === "A") return 1;
+    if (value === "J") return 11;
+    if (value === "Q") return 12;
+    if (value === "K") return 13;
+
+    return parseInt(value);
+}
+
+function calculateScore(cards) {
+
+    let total = 0;
+
+    cards.forEach(card => {
+        total += getCardValue(card);
+    });
+
+    return total % 10;
+}
 const socket=io();
 let roomCode="";
 
