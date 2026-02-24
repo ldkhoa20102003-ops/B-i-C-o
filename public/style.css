@@ -1,0 +1,16 @@
+body{
+background: radial-gradient(circle,#0b6623,#013220);
+color:white;
+font-family:Arial;
+text-align:center;
+}
+input,select,button{
+padding:10px;
+margin:5px;
+font-size:16px;
+}
+button{
+background:gold;
+border:none;
+cursor:pointer;
+}
